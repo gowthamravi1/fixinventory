@@ -1357,4 +1357,63 @@ class GcpContainerOperation(GcpResource):
             builder.add_edge(self, reverse=True, clazz=GcpContainerCluster, link=self.target_link)
 
 
-resources: List[Type[GcpResource]] = [GcpContainerCluster, GcpContainerOperation]
+@define(eq=False, slots=False)
+class GcpContainerBackup(GcpResource):
+    kind: ClassVar[str] = "gcp_container_backup"
+    _kind_display: ClassVar[str] = "GCP GKE Backup"
+    _kind_description: ClassVar[str] = (
+        "Backup for GKE provides a way to protect GKE clusters by creating and managing backups."
+    )
+    _docs_url: ClassVar[str] = (
+        "https://cloud.google.com/kubernetes-engine/docs/add-on/backup-for-gke"
+    )
+    _kind_service: ClassVar[Optional[str]] = "gkebackup"
+    _metadata: ClassVar[Dict[str, Any]] = {"icon": "backup", "group": "managed_kubernetes"}
+    api_spec: ClassVar[GcpApiSpec] = GcpApiSpec(
+        service="gkebackup",
+        version="v1",
+        accessors=["projects", "locations", "backups"],
+        action="list",
+        request_parameter={"parent": "projects/{project}/locations/-"},
+        request_parameter_in={"project"},
+        response_path="backups",
+        response_regional_sub_path=None,
+    )
+    mapping: ClassVar[Dict[str, Bender]] = {
+        "id": S("uid").or_else(S("name")),
+        "name": S("name"),
+        "ctime": S("createTime"),
+        "create_time": S("createTime"),
+        "complete_time": S("completeTime"),
+        "description": S("description"),
+        "cluster": S("clusterMetadata", "cluster"),
+        "state": S("state"),
+        "update_time": S("updateTime"),
+        "size_bytes": S("sizeBytes"),
+        "config_backup_size_bytes": S("configBackupSizeBytes"),
+        "contains_secrets": S("containsSecrets"),
+        "contains_volume_data": S("containsVolumeData"),
+        "pod_count": S("podCount"),
+        "resource_count": S("resourceCount"),
+        "volume_count": S("volumeCount"),
+        "tags": S("labels", default={}),
+    }
+    cluster: Optional[str] = field(default=None)
+    state: Optional[str] = field(default=None)
+    create_time: Optional[datetime] = field(default=None)
+    update_time: Optional[datetime] = field(default=None)
+    complete_time: Optional[datetime] = field(default=None)
+    size_bytes: Optional[int] = field(default=None)
+    config_backup_size_bytes: Optional[int] = field(default=None)
+    contains_secrets: Optional[bool] = field(default=None)
+    contains_volume_data: Optional[bool] = field(default=None)
+    pod_count: Optional[int] = field(default=None)
+    resource_count: Optional[int] = field(default=None)
+    volume_count: Optional[int] = field(default=None)
+
+    def connect_in_graph(self, builder: GraphBuilder, source: Json) -> None:
+        if self.cluster:
+            builder.add_edge(self, reverse=True, clazz=GcpContainerCluster, link=self.cluster)
+
+
+resources: List[Type[GcpResource]] = [GcpContainerCluster, GcpContainerOperation, GcpContainerBackup]
