@@ -1,0 +1,132 @@
+[
+  {
+    "allNamespaces": true,
+    "clusterMetadata": {
+      "backupCrdVersions": {
+        "backupjobs.gkebackup.gke.io": "v1",
+        "protectedapplicationgroups.gkebackup.gke.io": "v1",
+        "protectedapplications.gkebackup.gke.io": "v1",
+        "restorejobs.gkebackup.gke.io": "v1"
+      },
+      "cluster": "projects/axial-theater-464303-n1/locations/us-central1-a/clusters/secure-demo-cluster",
+      "gkeVersion": "v1.33.2-gke.1240000",
+      "k8sVersion": "1.33"
+    },
+    "completeTime": "2025-08-11T02:02:09.766568573Z",
+    "configBackupSizeBytes": "680355",
+    "containsSecrets": true,
+    "containsVolumeData": true,
+    "createTime": "2025-08-11T02:00:20.198571130Z",
+    "deleteLockDays": 30,
+    "deleteLockExpireTime": "2025-09-10T02:00:20.187219850Z",
+    "etag": "8",
+    "name": "projects/axial-theater-464303-n1/locations/us-central1/backupPlans/secure-demo-cluster-backup-plan/backups/sched-2025-0811-0200",
+    "podCount": 1,
+    "resourceCount": 489,
+    "retainDays": 30,
+    "retainExpireTime": "2025-09-10T02:42:20.187219850Z",
+    "sizeBytes": "849187",
+    "state": "SUCCEEDED",
+    "uid": "41a92b43-d8d6-40c6-b742-b188796a9249",
+    "updateTime": "2025-08-11T02:02:13.218590155Z",
+    "volumeCount": 1
+  },
+  {
+    "allNamespaces": true,
+    "clusterMetadata": {
+      "backupCrdVersions": {
+        "backupjobs.gkebackup.gke.io": "v1",
+        "protectedapplicationgroups.gkebackup.gke.io": "v1",
+        "protectedapplications.gkebackup.gke.io": "v1",
+        "restorejobs.gkebackup.gke.io": "v1"
+      },
+      "cluster": "projects/axial-theater-464303-n1/locations/us-central1-a/clusters/secure-demo-cluster",
+      "gkeVersion": "v1.33.2-gke.1240000",
+      "k8sVersion": "1.33"
+    },
+    "completeTime": "2025-08-11T13:00:34.645010808Z",
+    "configBackupSizeBytes": "688545",
+    "containsSecrets": true,
+    "containsVolumeData": true,
+    "createTime": "2025-08-11T12:58:46.568102908Z",
+    "deleteLockDays": 30,
+    "deleteLockExpireTime": "2025-09-10T12:58:46.532699956Z",
+    "description": "To Test Restore ",
+    "etag": "8",
+    "manual": true,
+    "name": "projects/axial-theater-464303-n1/locations/us-central1/backupPlans/secure-demo-cluster-backup-plan/backups/backup-restore-test",
+    "podCount": 1,
+    "resourceCount": 489,
+    "retainDays": 30,
+    "retainExpireTime": "2025-09-10T13:55:46.532699956Z",
+    "sizeBytes": "706849",
+    "state": "SUCCEEDED",
+    "uid": "f013b733-962e-478f-802e-dd0cb05f6509",
+    "updateTime": "2025-08-11T13:00:36.878240740Z",
+    "volumeCount": 1
+  },
+  {
+    "allNamespaces": true,
+    "clusterMetadata": {
+      "backupCrdVersions": {
+        "backupjobs.gkebackup.gke.io": "v1",
+        "protectedapplicationgroups.gkebackup.gke.io": "v1",
+        "protectedapplications.gkebackup.gke.io": "v1",
+        "restorejobs.gkebackup.gke.io": "v1"
+      },
+      "cluster": "projects/axial-theater-464303-n1/locations/us-central1-a/clusters/secure-demo-cluster",
+      "gkeVersion": "v1.33.2-gke.1240000",
+      "k8sVersion": "1.33"
+    },
+    "completeTime": "2025-08-13T02:01:54.574038150Z",
+    "configBackupSizeBytes": "685987",
+    "containsSecrets": true,
+    "containsVolumeData": true,
+    "createTime": "2025-08-13T02:00:00.197571585Z",
+    "deleteLockDays": 30,
+    "deleteLockExpireTime": "2025-09-12T02:00:00.177943675Z",
+    "etag": "8",
+    "name": "projects/axial-theater-464303-n1/locations/us-central1/backupPlans/secure-demo-cluster-backup-plan/backups/sched-2025-0813-0200",
+    "podCount": 1,
+    "resourceCount": 489,
+    "retainDays": 30,
+    "retainExpireTime": "2025-09-12T02:10:00.177943675Z",
+    "sizeBytes": "715939",
+    "state": "SUCCEEDED",
+    "uid": "266604f3-3ae9-43b7-b409-425cd0853f0b",
+    "updateTime": "2025-08-13T02:01:56.809058891Z",
+    "volumeCount": 1
+  },
+  {
+    "allNamespaces": true,
+    "clusterMetadata": {
+      "backupCrdVersions": {
+        "backupjobs.gkebackup.gke.io": "v1",
+        "protectedapplicationgroups.gkebackup.gke.io": "v1",
+        "protectedapplications.gkebackup.gke.io": "v1",
+        "restorejobs.gkebackup.gke.io": "v1"
+      },
+      "cluster": "projects/axial-theater-464303-n1/locations/us-central1-a/clusters/secure-demo-cluster",
+      "gkeVersion": "v1.33.2-gke.1240000",
+      "k8sVersion": "1.33"
+    },
+    "completeTime": "2025-08-12T02:01:51.627331722Z",
+    "configBackupSizeBytes": "684963",
+    "containsSecrets": true,
+    "containsVolumeData": true,
+    "createTime": "2025-08-12T02:00:00.175885702Z",
+    "deleteLockDays": 30,
+    "deleteLockExpireTime": "2025-09-11T02:00:00.162909033Z",
+    "etag": "8",
+    "name": "projects/axial-theater-464303-n1/locations/us-central1/backupPlans/secure-demo-cluster-backup-plan/backups/sched-2025-0812-0200",
+    "podCount": 1,
+    "resourceCount": 489,
+    "retainDays": 30,
+    "retainExpireTime": "2025-09-11T02:31:00.162909033Z",
+    "sizeBytes": "684963",
+    "state": "SUCCEEDED",
+    "uid": "13fed59f-debf-4782-9291-0c716d338136",
+    "updateTime": "2025-08-12T02:01:53.847911983Z",
+    "volumeCount": 1
+  }
+]
